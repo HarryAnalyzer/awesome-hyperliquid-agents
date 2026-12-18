@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 105 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 107 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -165,12 +165,14 @@ Also useful here: [Senpi](#entry-senpi), listed under Agents; [Allium](#entry-al
 
 Servers an agent calls through the Model Context Protocol, from any MCP client. Those listed in an assistant's own directory are under In your AI assistant.
 
-**Start here** (free to try, no key, no account, never touches funds): [AlgoVault crypto-quant-signal-mcp](#entry-algovault-crypto-quant-signal-mcp), [Buildix](#entry-buildix), [Ironflow MCP](#entry-ironflow-mcp), [Tessera Analytics](#entry-tessera-analytics).
+**Start here** (free to try, no key, no account, never touches funds): [AgentCoffeeBreak](#entry-agentcoffeebreak), [AlgoVault crypto-quant-signal-mcp](#entry-algovault-crypto-quant-signal-mcp), [Buildix](#entry-buildix), [Ironflow MCP](#entry-ironflow-mcp), [Tessera Analytics](#entry-tessera-analytics).
 
 ### Market data
 
 Servers for reading markets, wallets and history.
 
+- <a id="entry-agentcoffeebreak"></a>[AgentCoffeeBreak](https://agentcoffeebreak.com) - Hosted MCP server and API that watches Hyperliquid perp mark prices, hourly funding rates and wallet margin ratios and fires one alert when a threshold crosses. Read-only: it does not trade, send transactions or hold keys. Five free jobs, then paid.<br>
+  `closed` · `needs: nothing` · `funds: none` · `live: no` · `pay: free-tier`
 - <a id="entry-algovault-crypto-quant-signal-mcp"></a>[AlgoVault crypto-quant-signal-mcp](https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp) - Hosted MCP server returning trade signals, market regime, support and resistance zones and cross-venue funding spreads for perps on Hyperliquid and other venues. Free tier without a key; more calls need a sign-in.<br>
   `MIT` · `needs: nothing` · `funds: none` · `live: no` · `pay: free-tier`
 - <a id="entry-allium"></a>[Allium](https://docs.allium.so/ai/mcp/tools-reference/hyperliquid) - Hosted MCP server, REST API and SQL tables for Hyperliquid: the info API through a proxy without per-IP rate limits, plus fills, orders, full order-book snapshots, positions, funding and PnL history; needs an Allium account or API key.<br>
@@ -224,7 +226,7 @@ Risk limits, approvals and pre-trade checks for agents.
 
 Ways to test a strategy without real money. A forward simulation trades virtual money at live prices, a backtest replays past data, and testnet is Hyperliquid's test exchange. They answer different questions.
 
-**Start here** (free to try, no key, no account, never touches funds): [hftbacktest](#entry-hftbacktest), [HyPaper](#entry-hypaper), [market-maker-rs](#entry-market-maker-rs), [slick-sim](#entry-slick-sim).
+**Start here** (free to try, no key, no account, never touches funds): [hftbacktest](#entry-hftbacktest), [HyPaper](#entry-hypaper), [market-maker-rs](#entry-market-maker-rs), [Shadowbook](#entry-shadowbook), [slick-sim](#entry-slick-sim).
 
 ### Forward simulation
 
@@ -234,6 +236,8 @@ Virtual money at live prices. A forward simulation shows how a strategy behaves 
   `MIT` · `needs: nothing` · `funds: none` · `simulate: forward` · `live: no` · `pay: free`
 - <a id="entry-hypersim"></a>[HyperSim](https://senpi.ai/hypersim) - Senpi's simulated Hyperliquid exchange for strategies written as code: a Python strategy, new or adapted from Senpi's open-source templates, runs with its variants side by side on a virtual balance against Hyperliquid's live order book and funding; reached through the Senpi plugin or a Senpi agent, needs a Senpi sign-in and runs on Senpi credits.<br>
   `closed` · `needs: account` · `funds: none` · `simulate: forward` · `live: no` · `pay: free-tier` · `maintainer's own`
+- <a id="entry-shadowbook"></a>[Shadowbook](https://github.com/DevSingh05/Shadowbook) - Self-hosted paper exchange that answers Hyperliquid's info, exchange and WebSocket APIs, accepts the official SDKs' signatures and fills paper orders against the live mainnet book, with funding, liquidations and a local MCP server for agents.<br>
+  `MIT` · `needs: nothing` · `funds: none` · `simulate: forward, backtest` · `live: no` · `pay: free`
 - <a id="entry-slick-sim"></a>[slick-sim](https://github.com/SlickQuant/slick-sim) - C++ exchange simulator that mirrors live Hyperliquid (and Coinbase, CME, ICE) market data into a local matching engine and serves the venue's own order-entry API on local ports, so a bot can paper trade unchanged.<br>
   `MIT` · `needs: nothing` · `funds: none` · `simulate: forward` · `live: no` · `pay: free`
 
