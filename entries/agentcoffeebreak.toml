@@ -1,0 +1,15 @@
+name = "AgentCoffeeBreak"
+url = "https://agentcoffeebreak.com"
+section = "mcp-data"
+description = "Hosted MCP server and API that watches Hyperliquid perp mark prices, hourly funding rates and wallet margin ratios and fires one alert when a threshold crosses. Read-only: it does not trade, send transactions or hold keys. Five free jobs, then paid."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://agentcoffeebreak.com/services/watch-a-base-wallet-or-hyperliquid-price"
+repo = "AgentCoffeeBreak/agentcoffeebreak-plugin"
+verified = 2026-12-15
+check = "ran"
