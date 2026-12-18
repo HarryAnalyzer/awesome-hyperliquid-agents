@@ -1,0 +1,14 @@
+name = "Bitpont Market Depth"
+url = "https://www.bitpont.com/developers/markets/"
+section = "data"
+description = "One API request returns a Hyperliquid spot or perpetual order book and price candles. Each read reports its own status. No account or API key is required."
+interface = ["api"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://www.bitpont.com/developers/api-reference/"
+verified = 2026-12-18
+check = "ran"
