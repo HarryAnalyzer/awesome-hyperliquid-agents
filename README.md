@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 107 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 108 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -165,7 +165,7 @@ Also useful here: [Senpi](#entry-senpi), listed under Agents; [Allium](#entry-al
 
 Servers an agent calls through the Model Context Protocol, from any MCP client. Those listed in an assistant's own directory are under In your AI assistant.
 
-**Start here** (free to try, no key, no account, never touches funds): [AgentCoffeeBreak](#entry-agentcoffeebreak), [AlgoVault crypto-quant-signal-mcp](#entry-algovault-crypto-quant-signal-mcp), [Buildix](#entry-buildix), [Ironflow MCP](#entry-ironflow-mcp), [Tessera Analytics](#entry-tessera-analytics).
+**Start here** (free to try, no key, no account, never touches funds): [AgentCoffeeBreak](#entry-agentcoffeebreak), [AlgoVault crypto-quant-signal-mcp](#entry-algovault-crypto-quant-signal-mcp), [Buildix](#entry-buildix), [Hyperodds MCP](#entry-hyperodds-mcp), [Ironflow MCP](#entry-ironflow-mcp), [Tessera Analytics](#entry-tessera-analytics).
 
 ### Market data
 
@@ -185,6 +185,8 @@ Servers for reading markets, wallets and history.
   works in ChatGPT, Claude · approved in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abb47a3f574819184090119e269e240), [Claude](https://claude.com/marketplace/connectors/coinversa-pulse)
 - <a id="entry-hyperdash"></a>[Hyperdash](https://hyperdash.com/products/data/api) - Hosted MCP server, REST API and WebSocket streams for Hyperliquid trades, order books, liquidations, funding and wallet history; needs a Hyperdash account and API key or OAuth.<br>
   `closed` · `needs: api-key` · `funds: none` · `live: no` · `pay: paid`
+- <a id="entry-hyperodds-mcp"></a>[Hyperodds MCP](https://usehyperodds.com/docs/mcp) - Hosted MCP server for Hyperliquid's HIP-4 outcome markets from every deployer: live books, fair lines with their sources and the edge after fees where a line exists, settlement rules compared with Polymarket and with other deployers listing the same question, results, trade flow, public forecast records, Hyperliquid perp prices and funding, and public positions by wallet address. Needs no key or account. No tool can place an order or sign for a wallet; the only writes are signed forecasts entered in public records.<br>
+  `closed` · `needs: nothing` · `funds: none` · `live: no` · `pay: free`
 - <a id="entry-ironflow-mcp"></a>[Ironflow MCP](https://github.com/ironflowsh/mcp) - Hosted MCP server for Hyperliquid market data from its own nodes, wallet analytics, read-only SQL and liquidation alerts; works keyless with lower limits, and a free key raises them.<br>
   `MIT` · `needs: nothing` · `funds: none` · `live: no` · `pay: free-tier`
 - <a id="entry-nansen"></a>[Nansen](https://docs.nansen.ai/api/hyperliquid) - MCP server, REST API and CLI with Smart Money labels, wallet perp positions and trades, leaderboards and a perp screener for Hyperliquid; needs a Nansen account or API key.<br>

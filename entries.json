@@ -1377,6 +1377,32 @@
       "by_maintainer": false
     },
     {
+      "name": "Hyperodds MCP",
+      "url": "https://usehyperodds.com/docs/mcp",
+      "section": "mcp-data",
+      "description": "Hosted MCP server for Hyperliquid's HIP-4 outcome markets from every deployer: live books, fair lines with their sources and the edge after fees where a line exists, settlement rules compared with Polymarket and with other deployers listing the same question, results, trade flow, public forecast records, Hyperliquid perp prices and funding, and public positions by wallet address. Needs no key or account. No tool can place an order or sign for a wallet; the only writes are signed forecasts entered in public records.",
+      "interface": [
+        "mcp-remote"
+      ],
+      "license": "closed",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "pay": [
+        "free"
+      ],
+      "source": "https://usehyperodds.com/docs/mcp",
+      "check": "ran",
+      "reviewed_commit": null,
+      "key_paths": [],
+      "works_in": [],
+      "listed_in": [],
+      "also_in": [],
+      "verified": "2026-12-13",
+      "by_maintainer": false
+    },
+    {
       "name": "Ironflow MCP",
       "url": "https://github.com/ironflowsh/mcp",
       "section": "mcp-data",
