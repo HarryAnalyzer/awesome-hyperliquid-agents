@@ -1,0 +1,14 @@
+name = "Bitpont Perpetual Markets"
+url = "https://www.bitpont.com/developers/api-reference/#operation-perpetual-markets"
+section = "data"
+description = "One read-only request returns the first page of perpetual markets from Hyperliquid, GMX and Ostium, with a separate status and observation time for each venue. No API key is required."
+interface = ["api"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://www.bitpont.com/developers/markets/"
+verified = 2026-12-18
+check = "ran"
