@@ -1,0 +1,15 @@
+name = "Shadowbook"
+url = "https://github.com/DevSingh05/Shadowbook"
+section = "sim-forward"
+description = "Self-hosted paper exchange that answers Hyperliquid's info, exchange and WebSocket APIs, accepts the official SDKs' signatures and fills paper orders against the live mainnet book, with funding, liquidations and a local MCP server for agents."
+interface = ["cli", "api", "mcp-local"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = ["forward", "backtest"]
+live = "no"
+pay = ["free"]
+source = "https://github.com/DevSingh05/Shadowbook#readme"
+repo = "DevSingh05/Shadowbook"
+verified = 2026-12-16
+check = "ran"
