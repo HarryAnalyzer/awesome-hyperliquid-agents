@@ -309,7 +309,7 @@ Libraries and command lines that an agent, or code it writes, uses to call Hyper
 ### Multi-language
 
 - <a id="entry-ccxt"></a>[CCXT](https://github.com/ccxt/ccxt) - Unified exchange library for JavaScript, TypeScript, Python, C#, PHP, Go, Java and Rust, with a Hyperliquid integration named in the official API docs.<br>
-  `MIT` · `needs: wallet-key` · `funds: you` · `simulate: testnet` · `live: auto` · `pay: free, trade-fee, referral` · code read at [a3b351f](https://github.com/ccxt/ccxt/tree/a3b351fc84702147e79d27444c484de9ea382e3e)
+  `MIT` · `needs: wallet-key` · `funds: you` · `simulate: testnet` · `live: auto` · `pay: free, trade-fee, referral` · code read at [7b05b5a](https://github.com/ccxt/ccxt/tree/7b05b5a7a4e2071a612d711d8ee785300cc98921)
 - <a id="entry-quicknode-hyperliquid-sdk"></a>[QuickNode hyperliquid-sdk](https://github.com/quiknode-labs/hyperliquid-sdk) - Community SDKs from QuickNode for Python, TypeScript, Rust and Go with one-call orders and HIP-3 and HIP-4 support; reads work on the public API, while order placement uses a QuickNode endpoint.<br>
   `MIT` · `needs: wallet-key` · `funds: you` · `live: auto` · `pay: free, trade-fee` · code read at [f6713ff](https://github.com/quiknode-labs/hyperliquid-sdk/tree/f6713ffeec6ac159a2006cef88a7b2be43694ee7)
 
@@ -380,7 +380,7 @@ Code-first frameworks with stated Hyperliquid support.
 - <a id="entry-octobot"></a>[OctoBot](https://github.com/Drakkar-Software/OctoBot) - Bot for grid, DCA, AI and TradingView strategies with backtesting and paper trading; trades Hyperliquid spot through its REST and WebSocket APIs.<br>
   `GPL-3.0` · `needs: wallet-key` · `funds: you` · `simulate: backtest, forward` · `live: auto` · `pay: free, trade-fee, referral` · code read at [fe09c95](https://github.com/Drakkar-Software/OctoBot/tree/fe09c9585519a41b420329ebe71bf867c64e8f32)
 - <a id="entry-passivbot"></a>[Passivbot](https://github.com/enarjord/passivbot) - Perpetual futures bot in Python and Rust that manages resting limit orders, with a backtester and optimizer; supports Hyperliquid.<br>
-  `Unlicense` · `needs: wallet-key` · `funds: you` · `simulate: backtest` · `live: auto` · `pay: free, trade-fee, referral` · code read at [ac1335e](https://github.com/enarjord/passivbot/tree/ac1335e7dad9163fd4ab6609cd92e7db8d81180f)
+  `Unlicense` · `needs: wallet-key` · `funds: you` · `simulate: backtest` · `live: auto` · `pay: free, trade-fee, referral` · code read at [0e94bcf](https://github.com/enarjord/passivbot/tree/0e94bcf4ab7c011d4c3aa9b1d20bd6deb28740fa)
 
 ## Infrastructure
 

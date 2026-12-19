@@ -2468,7 +2468,7 @@
       "source": "https://docs.ccxt.com/#/exchanges/hyperliquid",
       "check": "read",
       "repo": "ccxt/ccxt",
-      "reviewed_commit": "a3b351fc84702147e79d27444c484de9ea382e3e",
+      "reviewed_commit": "7b05b5a7a4e2071a612d711d8ee785300cc98921",
       "key_paths": [
         "postinstall.js",
         "python/ccxt/async_support/hyperliquid.py",
@@ -2483,7 +2483,7 @@
       "works_in": [],
       "listed_in": [],
       "also_in": [],
-      "verified": "2026-12-08",
+      "verified": "2026-12-11",
       "by_maintainer": false
     },
     {
@@ -3363,7 +3363,7 @@
       "source": "https://github.com/enarjord/passivbot",
       "check": "read",
       "repo": "enarjord/passivbot",
-      "reviewed_commit": "ac1335e7dad9163fd4ab6609cd92e7db8d81180f",
+      "reviewed_commit": "0e94bcf4ab7c011d4c3aa9b1d20bd6deb28740fa",
       "key_paths": [
         "container/entrypoint.sh",
         "container/render_api_keys.py",
@@ -3375,7 +3375,7 @@
       "works_in": [],
       "listed_in": [],
       "also_in": [],
-      "verified": "2026-12-08",
+      "verified": "2026-12-11",
       "by_maintainer": false
     },
     {
