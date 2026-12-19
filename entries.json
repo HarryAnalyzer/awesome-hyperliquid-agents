@@ -3195,7 +3195,9 @@
       "needs": "wallet-key",
       "funds": "you",
       "simulate": [
-        "forward"
+        "backtest",
+        "forward",
+        "testnet"
       ],
       "live": "auto",
       "pay": [
