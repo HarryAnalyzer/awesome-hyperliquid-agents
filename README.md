@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 108 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 109 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -265,7 +265,7 @@ Hyperliquid's own test network, with test funds.
 
 APIs and files. MCP servers are listed above.
 
-**Start here** (free to try, no key, no account, never touches funds): [Aperiodic](#entry-aperiodic), [DefiLlama](#entry-defillama), [Vike Data API](#entry-vike-data-api).
+**Start here** (free to try, no key, no account, never touches funds): [Aperiodic](#entry-aperiodic), [DefiLlama](#entry-defillama), [hip3-oracle-guard](#entry-hip3-oracle-guard), [Vike Data API](#entry-vike-data-api).
 
 - <a id="entry-0xarchive"></a>[0xArchive](https://0xarchive.io) - Historical and live Hyperliquid and Lighter market data by REST, WebSocket replay, webhooks and Parquet export, plus a hosted MCP server and a CLI; needs an 0xArchive API key.<br>
   `closed` · `needs: api-key` · `funds: none` · `live: no` · `pay: free-tier`<br>
@@ -282,6 +282,8 @@ APIs and files. MCP servers are listed above.
   `closed` · `needs: nothing` · `funds: none` · `live: no` · `pay: free-tier`
 - <a id="entry-dune"></a>[Dune](https://dune.com/blockchains/hyperevm) - HyperEVM tables you can query with SQL, and through the Dune API with an API key.<br>
   `closed` · `needs: api-key` · `funds: none` · `live: no` · `pay: free-tier`
+- <a id="entry-hip3-oracle-guard"></a>[hip3-oracle-guard](https://github.com/imokokok/hip3-oracle-guard) - Read-only monitor of HIP-3 deployer oracles: every 30 minutes it grades each market's oracle price for deviation from the mark, weighted by open interest, and publishes the alerts and a permanent incident history as JSONL and RSS an agent can read before trading those markets. Includes a TypeScript guard library that also checks feed staleness; no key or account.<br>
+  `MIT` · `needs: nothing` · `funds: none` · `live: no` · `pay: free`
 - <a id="entry-hydromancer"></a>[Hydromancer](https://hydromancer.xyz) - REST and WebSocket data API with L2 and L4 order book feeds, historical data and an explorer, listed in the official Builder Tools; needs an API key.<br>
   `closed` · `needs: api-key` · `funds: none` · `live: no` · `pay: paid`
 - <a id="entry-hypedexer"></a>[HypeDexer](https://hypedexer.com) - Data and node services from validator Enigma: indexed fills history, archive RPC, live streams, node peering and an MCP server with tools over the archive; needs a free API key.<br>
