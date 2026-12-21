@@ -857,6 +857,39 @@
       "by_maintainer": false
     },
     {
+      "name": "Hyperodds plugins",
+      "url": "https://github.com/usehyperodds/hyperodds-plugins",
+      "section": "ai-assistant",
+      "description": "Plugins that connect Claude Code, Codex and Gemini CLI to the hosted Hyperodds MCP server and add a skill for reading Hyperliquid's HIP-4 outcome markets, plus an OpenClaw skill whose script reads markets, new listings, fair lines and questions listed by more than one deployer. Needs no key. The plugins load every server tool; none can place an order or sign for a wallet, and the only writes are signed forecasts entered in public records.",
+      "interface": [
+        "skill",
+        "mcp-remote"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "pay": [
+        "free"
+      ],
+      "source": "https://github.com/usehyperodds/hyperodds-plugins",
+      "check": "read",
+      "repo": "usehyperodds/hyperodds-plugins",
+      "reviewed_commit": null,
+      "key_paths": [],
+      "works_in": [
+        "Claude Code",
+        "Codex",
+        "Gemini",
+        "OpenClaw"
+      ],
+      "listed_in": [],
+      "also_in": [],
+      "verified": "2026-12-13",
+      "by_maintainer": false
+    },
+    {
       "name": "Liqwall",
       "url": "https://liqwall.com",
       "section": "ai-assistant",
