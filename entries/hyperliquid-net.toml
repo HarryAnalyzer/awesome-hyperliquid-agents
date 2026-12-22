@@ -11,7 +11,7 @@ live = "auto"
 pay = ["free", "trade-fee"]
 source = "https://github.com/JKorf/HyperLiquid.Net"
 repo = "JKorf/HyperLiquid.Net"
-reviewed_commit = "d975588e3fa475bf855fbd5086181a544eb0cb8b"
+reviewed_commit = "091df2be4c8c55508186f3f2cf26d037f9e04ba1"
 key_paths = [
   "HyperLiquid.Net/Clients/BaseApi/Rest/HyperLiquidRestClientApiAccount.cs",
   "HyperLiquid.Net/Clients/SpotApi/Rest/HyperLiquidRestClientSpotApiAccount.cs",
@@ -23,5 +23,5 @@ key_paths = [
   "HyperLiquid.Net/Objects/HyperLiquidApiAddresses.cs",
   "HyperLiquid.Net/Utils/HyperLiquidUtils.cs",
 ]
-verified = 2026-12-08
+verified = 2026-12-21
 check = "read"
