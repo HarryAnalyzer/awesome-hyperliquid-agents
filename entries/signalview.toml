@@ -1,0 +1,14 @@
+name = "Signalview"
+url = "https://www.signalview.xyz/hyperliquid-mcp-server"
+section = "mcp-data"
+description = "Hosted MCP server and API returning signed, hash-chained trade calls with stop, target and reasons for Hyperliquid perps, plus each stream's resolved record. Reading needs no key; calls with the full record on stock, index and commodity perps are paid per call in USDC."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://www.signalview.xyz/hyperliquid-mcp-server"
+verified = 2026-12-22
+check = "ran"
