@@ -11,7 +11,7 @@ live = "auto"
 pay = ["free", "trade-fee", "referral"]
 source = "https://github.com/enarjord/passivbot"
 repo = "enarjord/passivbot"
-reviewed_commit = "0e94bcf4ab7c011d4c3aa9b1d20bd6deb28740fa"
+reviewed_commit = "36427801a3edbf54b61271bb1af7f5c92808b24a"
 key_paths = [
   "container/entrypoint.sh",
   "container/render_api_keys.py",
@@ -20,5 +20,5 @@ key_paths = [
   "src/exchanges/lighter_credentials.py",
   "src/procedures.py",
 ]
-verified = 2026-12-11
+verified = 2026-12-21
 check = "read"

@@ -11,7 +11,7 @@ live = "auto"
 pay = ["free", "trade-fee", "referral"]
 source = "https://www.freqtrade.io/en/stable/exchanges/#hyperliquid"
 repo = "freqtrade/freqtrade"
-reviewed_commit = "6aba2974846362a729021d053a48f0366fbfd50f"
+reviewed_commit = "090ec11fb36846952a071dfaed308f5fbb5ef9e8"
 key_paths = [
   "freqtrade/commands/deploy_ui.py",
   "freqtrade/configuration/config_secrets.py",
@@ -23,5 +23,5 @@ key_paths = [
   "freqtrade/rpc/webhook.py",
   "setup.sh",
 ]
-verified = 2026-12-08
+verified = 2026-12-21
 check = "read"
