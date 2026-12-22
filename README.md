@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 110 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 111 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -91,6 +91,8 @@ For open-code tools that take a key or can trade, "code read at" links to the ve
 
 Ready-made agents that research or trade Hyperliquid, hosted or self-hosted. Connectors and plugins that work inside ChatGPT, Claude, Grok and other assistants are under In your AI assistant.
 
+- <a id="entry-flippy"></a>[Flippy](https://flipsuite.xyz) - Chat wallet and trading agent for Discord that trades Hyperliquid perps and spot from a server or a DM. It opens, adjusts and closes positions with leverage, take profits and stop losses, places limit orders, and shows each order for you to confirm first unless you turn that off. It trades from your Flipwallet, a Privy server wallet whose key you can export, or, for perps, from your own Hyperliquid account through an API wallet that cannot withdraw. Needs a Discord account; trading in chat uses monthly credits, with more on a paid plan, and orders carry a Flipsuite builder fee.<br>
+  `closed` · `needs: account` · `funds: custodial` · `live: approval` · `pay: free-tier, trade-fee, referral`
 - <a id="entry-nofx"></a>[NOFX](https://github.com/NoFxAiOS/nofx) - Self-hosted AI trading system for Hyperliquid, Binance, OKX and Bitget that drafts trade plans for you to approve, or runs a strategy continuously in Autopilot mode; model calls are paid from a wallet you fund.<br>
   `AGPL-3.0` · `needs: wallet-key` · `funds: you` · `live: auto` · `pay: free, trade-fee` · code read at [65e9037](https://github.com/NoFxAiOS/nofx/tree/65e9037b452707c216d9746ea2c942fd1843badc)
 - <a id="entry-senpi"></a>[Senpi](https://senpi.ai) - Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet. Its connector lets ChatGPT, Claude, Grok, Hermes Agent or Muse drive your Senpi agent, which asks you to approve each trade unless you turn asking off. Needs a Senpi account; trades carry no Senpi trade fee on a paid plan or while the account has credits.<br>
