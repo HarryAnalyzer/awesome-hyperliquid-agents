@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 111 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 112 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -270,7 +270,7 @@ Hyperliquid's own test network, with test funds.
 
 APIs and files. MCP servers are listed above.
 
-**Start here** (free to try, no key, no account, never touches funds): [Aperiodic](#entry-aperiodic), [DefiLlama](#entry-defillama), [hip3-oracle-guard](#entry-hip3-oracle-guard), [Vike Data API](#entry-vike-data-api).
+**Start here** (free to try, no key, no account, never touches funds): [Aperiodic](#entry-aperiodic), [Bitpont Perpetual Markets](#entry-bitpont-perpetual-markets), [DefiLlama](#entry-defillama), [hip3-oracle-guard](#entry-hip3-oracle-guard), [Vike Data API](#entry-vike-data-api).
 
 - <a id="entry-0xarchive"></a>[0xArchive](https://0xarchive.io) - Historical and live Hyperliquid and Lighter market data by REST, WebSocket replay, webhooks and Parquet export, plus a hosted MCP server and a CLI; needs an 0xArchive API key.<br>
   `closed` · `needs: api-key` · `funds: none` · `live: no` · `pay: free-tier`<br>
@@ -278,6 +278,8 @@ APIs and files. MCP servers are listed above.
 - <a id="entry-aperiodic"></a>[Aperiodic](https://aperiodic.io) - Point-in-time perp data for Binance, OKX and Hyperliquid, including HIP-3 markets: order flow, order-book liquidity and slippage, by API, MCP server and Parquet files for backtests; a free preview needs no key.<br>
   `closed` · `needs: nothing` · `funds: none` · `live: no` · `pay: free-tier`<br>
   works in ChatGPT · approved in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af18fffeccc8191a3e54cc816df3c63)
+- <a id="entry-bitpont-perpetual-markets"></a>[Bitpont Perpetual Markets](https://www.bitpont.com/developers/api-reference/#operation-perpetual-markets) - One keyless request returns first-page data from three venues. Hyperliquid main DEX rows include mark price, funding and open interest. GMX rows split long and short interest. Ostium rows include leverage limits and minimum notional.<br>
+  `closed` · `needs: nothing` · `funds: none` · `live: no` · `pay: free-tier`
 - <a id="entry-bitquery"></a>[Bitquery](https://docs.bitquery.io/docs/perpetuals/hyperliquid) - GraphQL and WebSocket API for Hyperliquid trades, orders, liquidations and prices; needs a Bitquery API key.<br>
   `closed` · `needs: api-key` · `funds: none` · `live: no` · `pay: free-tier`<br>
   works in Hermes Agent · approved in [Hermes Agent](https://hermesagent.com/marketplace/bitquery)
