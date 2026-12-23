@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 112 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 113 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -197,6 +197,8 @@ Servers for reading markets, wallets and history.
 - <a id="entry-nansen"></a>[Nansen](https://docs.nansen.ai/api/hyperliquid) - MCP server, REST API and CLI with Smart Money labels, wallet perp positions and trades, leaderboards and a perp screener for Hyperliquid; needs a Nansen account or API key.<br>
   `closed` · `needs: api-key` · `funds: you` · `live: auto` · `pay: free-tier, trade-fee`<br>
   works in ChatGPT, Claude · approved in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6aa751cb02ec8191bc9e22d48ba9789f), [Claude](https://claude.com/marketplace/connectors/nansen)
+- <a id="entry-sleuthxbt"></a>[SleuthXBT](https://sleuthxbt.com/mcp) - Hosted MCP server and REST API that answers plain-English questions about Hyperliquid traders' open positions, leverage and liquidation distance, and perp funding across venues; needs a SleuthXBT sign-in or API key.<br>
+  `closed` · `needs: account` · `funds: none` · `live: no` · `pay: free-tier`
 - <a id="entry-tessera-analytics"></a>[Tessera Analytics](https://tesseralytics.dev) - Hosted MCP server and REST API over a Hyperliquid data lake: 1-minute OHLCV with order flow, hourly funding and positioning, cross-sectional screens. Parquet downloads need a free API key; older history is paid.<br>
   `closed` · `needs: nothing` · `funds: none` · `live: no` · `pay: free-tier`
 

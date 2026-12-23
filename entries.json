@@ -1536,6 +1536,34 @@
       "by_maintainer": false
     },
     {
+      "name": "SleuthXBT",
+      "url": "https://sleuthxbt.com/mcp",
+      "section": "mcp-data",
+      "description": "Hosted MCP server and REST API that answers plain-English questions about Hyperliquid traders' open positions, leverage and liquidation distance, and perp funding across venues; needs a SleuthXBT sign-in or API key.",
+      "interface": [
+        "mcp-remote",
+        "api",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "account",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "pay": [
+        "free-tier"
+      ],
+      "source": "https://sleuthxbt.com/tools/hyperliquid-whale-tracker",
+      "check": "read",
+      "reviewed_commit": null,
+      "key_paths": [],
+      "works_in": [],
+      "listed_in": [],
+      "also_in": [],
+      "verified": "2026-12-22",
+      "by_maintainer": false
+    },
+    {
       "name": "Tessera Analytics",
       "url": "https://tesseralytics.dev",
       "section": "mcp-data",
