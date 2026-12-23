@@ -82,7 +82,7 @@ An entry takes a key or can trade when `needs` is `wallet-key`, `live` is not `n
 2. **Two approvals.** Two maintainers, neither of them the submitter, and one of them has read the code path the key takes.
 3. **The version read is recorded.** That commit goes in `reviewed_commit`, and the README links to it.
 4. **The checklist in the pull request template is answered**, by the submitter and checked by the reviewer: where the key is loaded and every host the tool talks to; anything fetched and run at install, and any obfuscated code; whether the package name and publisher match the repository; any withdraw, send or approve call; the builder fee and its maximum.
-5. **90 days of public history** for the repository and its package, unless it comes from a known exchange or protocol team. Age is used and not stars, because stars can be bought.
+5. **Public history: 30 days for open code, 45 days for a closed tool.** Open code counts from the first public release of its repository and package. A closed tool counts from its first public launch, shown by something dated, such as a launch post or an app listing. A tool from a known exchange or protocol team is exempt. Age is used and not stars, because stars can be bought.
 6. **Never run with a real key.** Reviewers and their agents test in a throwaway environment only.
 
 After listing:
