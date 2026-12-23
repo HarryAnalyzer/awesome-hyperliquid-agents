@@ -1,7 +1,7 @@
 name = "HyperPodium bots kit"
 url = "https://github.com/hyperpodium/hyperpodium-bots"
-section = "sdk-multi"
-description = "TypeScript and Python client for the HyperPodium read API, with a webhook verifier and a scaffolder for Hyperliquid testnet example bots. Needs a free read key."
+section = "data"
+description = "TypeScript and Python client for the HyperPodium read API (Hyperliquid trader, bot and agent leaderboards), with a webhook verifier and a scaffolder for example bots that trade on Hyperliquid testnet only. Needs a free read key; the testnet bots also need a testnet API wallet key."
 interface = ["sdk", "api", "cli"]
 license = "MIT"
 needs = "api-key"
