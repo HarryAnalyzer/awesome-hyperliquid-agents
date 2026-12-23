@@ -1818,7 +1818,7 @@
       "source": "https://github.com/Senpi-ai/senpi-skills#readme",
       "check": "read",
       "repo": "Senpi-ai/senpi-skills",
-      "reviewed_commit": "f146977c7a86bb231a3892a1924527ab65b563c0",
+      "reviewed_commit": "67244ed9660b8d63207ea3b7b3a10bf51c36c527",
       "key_paths": [
         "quant-desk/scripts/hl_api.py",
         "quant-desk/scripts/mcp_client.py",
@@ -1849,7 +1849,7 @@
       "works_in": [],
       "listed_in": [],
       "also_in": [],
-      "verified": "2026-12-11",
+      "verified": "2026-12-21",
       "by_maintainer": true
     },
     {
