@@ -1,0 +1,15 @@
+name = "HyperPodium bots kit"
+url = "https://github.com/hyperpodium/hyperpodium-bots"
+section = "data"
+description = "TypeScript and Python client for the HyperPodium read API (Hyperliquid trader, bot and agent leaderboards), with a webhook verifier and a scaffolder for example bots that trade on Hyperliquid testnet only. Needs a free read key; the testnet bots also need a testnet API wallet key."
+interface = ["sdk", "api", "cli"]
+license = "MIT"
+needs = "api-key"
+funds = "you"
+simulate = ["testnet"]
+live = "no"
+pay = ["free"]
+source = "https://github.com/hyperpodium/hyperpodium-bots#readme"
+repo = "hyperpodium/hyperpodium-bots"
+verified = 2026-12-21
+check = "read"
