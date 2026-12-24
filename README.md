@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 114 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 113 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -237,7 +237,7 @@ Risk limits, approvals and pre-trade checks for agents.
 
 Ways to test a strategy without real money. A forward simulation trades virtual money at live prices, a backtest replays past data, and testnet is Hyperliquid's test exchange. They answer different questions.
 
-**Start here** (free to try, no key, no account, never touches funds): [hftbacktest](#entry-hftbacktest), [HyPaper](#entry-hypaper), [market-maker-rs](#entry-market-maker-rs), [Shadowbook](#entry-shadowbook), [slick-sim](#entry-slick-sim).
+**Start here** (free to try, no key, no account, never touches funds): [hftbacktest](#entry-hftbacktest), [HyPaper](#entry-hypaper), [market-maker-rs](#entry-market-maker-rs), [Shadowbook](#entry-shadowbook).
 
 ### Forward simulation
 
@@ -249,8 +249,6 @@ Virtual money at live prices. A forward simulation shows how a strategy behaves 
   `closed` · `needs: account` · `funds: none` · `simulate: forward` · `live: no` · `pay: free-tier` · `maintainer's own`
 - <a id="entry-shadowbook"></a>[Shadowbook](https://github.com/DevSingh05/Shadowbook) - Self-hosted paper exchange that answers Hyperliquid's info, exchange and WebSocket APIs, accepts the official SDKs' signatures and fills paper orders against the live mainnet book, with funding, liquidations and a local MCP server for agents.<br>
   `MIT` · `needs: nothing` · `funds: none` · `simulate: forward, backtest` · `live: no` · `pay: free`
-- <a id="entry-slick-sim"></a>[slick-sim](https://github.com/SlickQuant/slick-sim) - C++ exchange simulator that mirrors live Hyperliquid (and Coinbase, CME, ICE) market data into a local matching engine and serves the venue's own order-entry API on local ports, so a bot can paper trade unchanged.<br>
-  `MIT` · `needs: nothing` · `funds: none` · `simulate: forward` · `live: no` · `pay: free`
 
 ### Backtest
 

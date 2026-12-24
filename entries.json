@@ -1985,36 +1985,6 @@
       "by_maintainer": false
     },
     {
-      "name": "slick-sim",
-      "url": "https://github.com/SlickQuant/slick-sim",
-      "section": "sim-forward",
-      "description": "C++ exchange simulator that mirrors live Hyperliquid (and Coinbase, CME, ICE) market data into a local matching engine and serves the venue's own order-entry API on local ports, so a bot can paper trade unchanged.",
-      "interface": [
-        "cli",
-        "api"
-      ],
-      "license": "MIT",
-      "needs": "nothing",
-      "funds": "none",
-      "simulate": [
-        "forward"
-      ],
-      "live": "no",
-      "pay": [
-        "free"
-      ],
-      "source": "https://github.com/SlickQuant/slick-sim",
-      "check": "read",
-      "repo": "SlickQuant/slick-sim",
-      "reviewed_commit": null,
-      "key_paths": [],
-      "works_in": [],
-      "listed_in": [],
-      "also_in": [],
-      "verified": "2026-12-08",
-      "by_maintainer": false
-    },
-    {
       "name": "0xArchive Quant",
       "url": "https://github.com/0xArchiveIO/0xarchive-quant",
       "section": "sim-backtest",
