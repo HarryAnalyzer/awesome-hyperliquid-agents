@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 113 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 114 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -301,6 +301,8 @@ APIs and files. MCP servers are listed above.
   `closed` · `needs: api-key` · `funds: none` · `live: no` · `pay: paid`
 - <a id="entry-hyperliquid-historical-data"></a>[Hyperliquid historical data](https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data) - Official requester-pays S3 buckets with L2 book snapshots, asset contexts, node fills and explorer blocks; downloading needs an AWS account.<br>
   `closed` · `needs: account` · `funds: none` · `live: no` · `pay: paid`
+- <a id="entry-hyperpodium-bots-kit"></a>[HyperPodium bots kit](https://github.com/hyperpodium/hyperpodium-bots) - TypeScript and Python client for the HyperPodium read API (Hyperliquid trader, bot and agent leaderboards), with a webhook verifier and a scaffolder for example bots that trade on Hyperliquid testnet only. Needs a free read key; the testnet bots also need a testnet API wallet key.<br>
+  `MIT` · `needs: api-key` · `funds: you` · `simulate: testnet` · `live: no` · `pay: free`
 - <a id="entry-hypertracker"></a>[HyperTracker](https://hypertracker.io) - API for Hyperliquid wallet positions, PnL, cohorts, liquidations and BBO, L2 and L4 order book streams with the wallet behind each order, plus webhooks and an LLM skill; needs an API key.<br>
   `closed` · `needs: api-key` · `funds: none` · `live: no` · `pay: free-tier`
 - <a id="entry-senpi-open-data"></a>[Senpi open data](https://senpi.ai/resources/learn/hyperliquid-market-data-json) - Two JSON endpoints with no key, free to use with a link back: every Hyperliquid perp Senpi covers, and a file per asset with market signals, top traders' positioning and Senpi's own signal score and written read; the page documents every field.<br>
