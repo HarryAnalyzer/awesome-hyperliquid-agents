@@ -1766,7 +1766,7 @@
         "backtest",
         "testnet"
       ],
-      "live": "approval",
+      "live": "auto",
       "pay": [
         "free"
       ],
