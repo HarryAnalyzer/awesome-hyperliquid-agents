@@ -17,4 +17,4 @@ My connection to the project (author, team member, user or none), answered by a 
 - Package name and publisher, and do they match the repository:
 - Every withdraw, send or approve call, and when it runs:
 - Builder fee per order and the maximum it asks you to approve:
-- Date of the repository's and the package's first public release:
+- Date of the repository's and the package's first public release (for a closed tool, its first public launch, with a link):
